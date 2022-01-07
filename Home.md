@@ -8,7 +8,8 @@ Or check the tentative semester schedule below 👇 .
 
 | Tutorial number |                                        Topics                                       |
 |:---------------:|:-----------------------------------------------------------------------------------:|
-|        0️⃣ 1️⃣        |                GitHub Organization Sign Up and Automated Build Systems               | 
+|        0️⃣ 0️⃣        |                Getting Started              | 
+|        0️⃣ 1️⃣        |                Maven & Gradle               | 
 |        0️⃣ 2️⃣        |                                   Code Review in GitHub and Gerrit Basics                                    | 
 |        0️⃣ 3️⃣        |                                        Static Analyzers, SonarQube and Infer                                        | 
 |        0️⃣ 4️⃣        |                                     API & Exploratory Testing                                     |
