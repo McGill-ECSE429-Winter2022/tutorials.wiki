@@ -16,3 +16,5 @@ Steps for signing up for GitHub classroom:
 <kbd>
   <img src="./figs/gettingStarted/joinTeam.jpg" height="400">
 </kbd>
+
+5. Make sure you have access to GitHub Education: https://education.github.com/
