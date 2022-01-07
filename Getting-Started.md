@@ -12,9 +12,9 @@ Steps for signing up for GitHub classroom:
 </kbd>
 
 4. Join team _AllStudents_
+5. Make sure you have access to GitHub Education: https://education.github.com/
 
 <kbd>
   <img src="./figs/gettingStarted/joinTeam.jpg" height="400">
 </kbd>
 
-5. Make sure you have access to GitHub Education: https://education.github.com/
