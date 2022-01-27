@@ -43,11 +43,15 @@ The default account created for your page has "admin/admin" as its credentials.
 . Setting up the project for analysis and running the analysis
 
 I have already setup the Ditto project in my SonarQube server account. Now, it's your turn to do so!
+
 * For doing so, you have to click the _+_ button to add the project manually. When doing so, you will be prompt to choose a "Project key" and a "Display name". By default, the "Display name" would follow your input for the "Project key". However, you can change the "Display name" to be different from the project key.
+
 * As the next step, you have to provide a "Token" for your project. This token is used for identifying your project. You can always revoke an existing token of a project and assign a new token to that project. Furthermore, different projects may use same token!
 By choosing a name for your token and clicking on the _Generate_ button, a new token assigned to your project would be generated. Click on the _Continue_ button. 
+
 * Now you need to choose the main programming language your project is written in. Ditto is based on Java. So, we would choose the _Java_ option. Furthermore, this project is built using Maven technology. So, we would choose the associated option for it.
 * By doing this, a bash/terminal command would be created. Running this command in the root directory of Ditto project, where its pom.xml file is located, would start the sonar static analysis on the project.
+
 **Attention** We might need to pass additional switch values to be able to run the sonar analysis as a Maven target. For instance, if there are no binaries associated with some Java classes, we need to pass a specific switch for this situation!
 
 * After finishing the analysis, the "Issues" tab would be activated and the analysis report would become visible.
