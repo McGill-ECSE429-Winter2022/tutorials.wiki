@@ -1,6 +1,6 @@
 # Structure to follow 
-
-## Bug Summary  
+> Don't forget to add the executive (overall) summary for the two sessions
+## Bug Summary Template
 
 ### Pre-conditions: 
  Mention the pre-requisite
@@ -34,24 +34,32 @@ e.g. Windows10
 ### Testers:
 e.g.
 
-Firstname Lastname firstname.lastname@mail.mcgill.ca
+|name               |email                             |id       |
+|-------------------|----------------------------------|---------|
+|Firstname Lastname |firstname.lastname@mail.mcgill.ca |260xxxxxx|
 ### Duration:  
-45 minutes 
-
+60 minutes 
 
 ### Test Notes: 
 /capability_name
 * note 1 (along with the screen shots)
 * note 2
 
-### Bugs Logged:
+## Session Summary
+* This is a bullet list created when the session findings are reviewed
+* This list answers the question of what we learned
+
+## Bugs Logged:
 List of bugs logged
+
+## Issues/Concerns and Testing Ideas
 ### Issues/Concerns:
 List of concerns
-### Testing Ideas:
-List of testing ideas
 
-Add references at the end if any.
+### Testing Ideas:
+List of new testing ideas for future
+
+> Add references at the end if any.
 
   
 
