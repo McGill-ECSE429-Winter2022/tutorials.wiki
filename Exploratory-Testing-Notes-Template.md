@@ -50,7 +50,7 @@ e.g.
 * This list answers the question of what we learned
 
 ## Bugs Logged:
-List of bugs logged
+List of bugs logged with the **Bug Summary Template** above
 
 ## Issues/Concerns and Testing Ideas
 ### Issues/Concerns:
