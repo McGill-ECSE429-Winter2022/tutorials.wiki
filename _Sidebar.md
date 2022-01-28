@@ -4,7 +4,7 @@
 
 * [Introduction](./Tutorial-0--Introduction)
 
-* [Exploratory Testing Notes Template](./Exploratory-Testing-Notes-Template)
+* [A1: Exploratory Testing Notes Template](./Exploratory-Testing-Notes-Template)
 
 ## Tutorial Notes
 
