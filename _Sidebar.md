@@ -4,6 +4,8 @@
 
 * [Introduction](./Tutorial-0--Introduction)
 
+* [A1: Exploratory Testing Notes Template](./Exploratory-Testing-Notes-Template)
+
 ## Tutorial Notes
 
 * [Tutorial-1: Maven and Gradle](./Tutorial-1--Maven-and-Gradle)
