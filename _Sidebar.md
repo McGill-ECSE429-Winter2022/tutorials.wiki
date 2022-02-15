@@ -15,4 +15,4 @@
 * [Tutorial-5: Unit Testing](./Tutorial-5-Unit-Testing-(JUnit,AssertJ,Mockito))
 * [Tutorial-6.1.1: Code Coverage](./Tutorial-6.1.1:-Code-Coverage)
 * [Tutorial-6.1.2: Docker](./Tutorial-6.1.2:-Docker)
-* [Tutorial-6.2: Integration Testing](./Tutorial-6.2:-Integration-Testing)
+<!-- * [Tutorial-6.2: Integration Testing](./Tutorial-6.2:-Integration-Testing) -->
