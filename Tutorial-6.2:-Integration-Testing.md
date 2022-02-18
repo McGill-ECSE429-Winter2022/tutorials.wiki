@@ -109,7 +109,7 @@ As shown in the image above, the following steps have to be done
 * Click Generate Project.
 * Import the project into Eclipse.
 
-Please update your POM file with this sample [POM file](https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/pom-integration.xml).
+Please update your POM file with this sample [POM file](https://github.com/McGill-ECSE429-Winter2022/tutorials/blob/main/sample_pom.xml).
 
 ### 2. Implementing Business Service for your Application
 All applications need data. Instead of talking to a real database, we will use an ArrayList - kind of an in-memory data store.
