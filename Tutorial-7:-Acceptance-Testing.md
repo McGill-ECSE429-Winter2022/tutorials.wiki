@@ -89,7 +89,7 @@ the example of this exercise -> list of ** feature files**.
 
 ### Write feature file
 
-1. Add a feature package in your test folder and create a feature file name _menuManagement.feature_.
+1. Add a `feature` folder in your test resource `src/test/resources` and create a feature file name _menuManagement.feature_.
 
 <kbd>
   <img style="opacity: 0.5;;" src="./figs/feature_add.png" height="300">
