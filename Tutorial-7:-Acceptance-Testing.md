@@ -270,15 +270,10 @@ We are not going to run all your test cases from Eclipse. We are going to be run
   * Add the following code:
 
 <kbd>
-
-  @RunWith(Cucumber.class)
-
-  @CucumberOptions(
-
-		  features= {"src/test/java/com/cucumberECSE429/features"},
-		  glue = {"stepDefinition"},
-		  plugin= {"pretty"}
-  )
+  @Suite
+  @IncludeEngines("cucumber")
+  @SelectClasspathResource("features")
+  @ConfigurationParameter(key = PLUGIN_PROPERTY_NAME, value = "pretty")
   public class MenuManagementTest {
 	
 
