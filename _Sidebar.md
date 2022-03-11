@@ -17,3 +17,4 @@
 * [Tutorial-6.1.2: Docker](./Tutorial-6.1.2:-Docker)
 * [Tutorial-6.2: Integration Testing](./Tutorial-6.2:-Integration-Testing)
 * [Tutorial-7: Acceptance Testing](./Tutorial-7:-Acceptance-Testing)
+* [Tutorial-8:-Model-based-testing](./Tutorial-8:-Model-based-testing)
