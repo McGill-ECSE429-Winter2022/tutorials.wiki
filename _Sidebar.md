@@ -18,3 +18,4 @@
 * [Tutorial-6.2: Integration Testing](./Tutorial-6.2:-Integration-Testing)
 * [Tutorial-7: Acceptance Testing](./Tutorial-7:-Acceptance-Testing)
 * [Tutorial-8:-Model-based Testing](./Tutorial-8:-Model-based-testing)
+* [Tutorial-9: Formal Verification by Model Checking](./Tutorial-9:-Acceptance-Testing)
